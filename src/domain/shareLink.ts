@@ -58,6 +58,14 @@ function readDetails(raw: Record<string, unknown> = {}): Details {
   return details;
 }
 
+function readBuildingTime(raw: unknown, asked: boolean): Pick<DataPipeline, 'buildingTime'> {
+  if (!asked) return {};
+  const b = (raw ?? {}) as Record<string, unknown>;
+  const people = Number.isInteger(b.people) && (b.people as number) >= 0 && (b.people as number) <= 1000 ? (b.people as number) : 0;
+  const hoursPerWeek = typeof b.hoursPerWeek === 'number' && b.hoursPerWeek >= 0 && b.hoursPerWeek <= 168 ? b.hoursPerWeek : 0;
+  return { buildingTime: { people, hoursPerWeek } };
+}
+
 /** Reads a link back into an Estimate, discarding anything it doesn't recognise. Returns null if unreadable. */
 export function decodeEstimate(encoded: string, newId: () => string): SharedEstimate | null {
   let raw: Record<string, unknown>;
@@ -81,6 +89,7 @@ export function decodeEstimate(encoded: string, newId: () => string): SharedEsti
         frequency: oneOf(template.frequencies, p.frequency, template.defaults.frequency),
         complexity: oneOf(COMPLEXITIES, p.complexity, template.defaults.complexity),
         sourceKind: oneOf(SOURCE_KINDS, p.sourceKind, 'database'),
+        ...readBuildingTime(p.buildingTime, template.buildingTime !== undefined),
         details: readDetails(p.details as Record<string, unknown>),
       };
     });

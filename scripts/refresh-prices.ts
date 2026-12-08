@@ -42,6 +42,8 @@ const CARD_KEYS: Record<DbuPriceKey, string> = {
   dltServerless: 'dlt_serverless',
   sqlServerless: 'sql_serverless',
   lakeflowConnect: 'lakeflow_connect',
+  interactiveServerless: 'interactive_serverless',
+  allPurpose: 'all_purpose_/_all_purpose_photon',
 };
 
 type DatabricksRow = {

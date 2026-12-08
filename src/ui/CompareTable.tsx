@@ -49,7 +49,7 @@ export function CompareTable({ cost, aud, onUse }: Props) {
           {cost.dataPipelines.map((d) => {
             const p = d.dataPipeline;
             const cheaper = saving(d);
-            const share = d.chosen.totalUsd / total;
+            const share = d.totalUsd / total;
             return (
               <tr key={p.id}>
                 <th scope="row" data-label="Data Pipeline">
@@ -76,6 +76,9 @@ export function CompareTable({ cost, aud, onUse }: Props) {
                       </option>
                     ))}
                   </select>
+                  {d.buildingTime && (
+                    <span className="muted small">+ {aud(d.buildingTime.totalUsd)} Building Time</span>
+                  )}
                   {cheaper && (
                     <span className="saving">
                       {aud(cheaper.amount)} a month less as {RUN_OPTION_LABELS[cheaper.cheapest.runOption]}
@@ -83,13 +86,13 @@ export function CompareTable({ cost, aud, onUse }: Props) {
                   )}
                 </td>
                 <td className="num" data-label="Per month">
-                  <strong>{aud(d.chosen.totalUsd)}</strong>
+                  <strong>{aud(d.totalUsd)}</strong>
                   <span className="muted small">
-                    {aud(d.chosen.lowUsd)} to {aud(d.chosen.highUsd)}
+                    {aud(d.lowUsd)} to {aud(d.highUsd)}
                   </span>
                 </td>
                 <td className="num" data-label="Per year">
-                  {aud(d.chosen.totalUsd * 12)}
+                  {aud(d.totalUsd * 12)}
                 </td>
                 <td data-label="Share of total">
                   <span className="share">

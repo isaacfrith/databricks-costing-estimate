@@ -676,6 +676,16 @@ select {
   font-size: 0.9rem;
 }
 
+.building-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.building-time .hint {
+  margin-top: 6px;
+}
+
 /* Run Option comparison */
 
 .comparison {

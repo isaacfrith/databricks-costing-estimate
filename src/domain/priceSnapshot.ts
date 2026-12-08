@@ -10,7 +10,9 @@ export type DbuPriceKey =
   | 'dltAdvanced'
   | 'dltServerless'
   | 'sqlServerless'
-  | 'lakeflowConnect';
+  | 'lakeflowConnect'
+  | 'interactiveServerless'
+  | 'allPurpose';
 
 export const DBU_PRICE_KEYS: readonly DbuPriceKey[] = [
   'jobsCompute',
@@ -21,6 +23,8 @@ export const DBU_PRICE_KEYS: readonly DbuPriceKey[] = [
   'dltServerless',
   'sqlServerless',
   'lakeflowConnect',
+  'interactiveServerless',
+  'allPurpose',
 ];
 
 export const SQL_WAREHOUSE_SIZES = [

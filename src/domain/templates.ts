@@ -1,4 +1,5 @@
 import type {
+  BuildingTime,
   Complexity,
   DataPipeline,
   DataVolume,
@@ -19,6 +20,8 @@ export type Template = {
   runOptions: RunOptionId[];
   pipelineEdition: PipelineEdition;
   asksSourceKind: boolean;
+  /** Starting Building Time, for Templates where people build the work by hand. */
+  buildingTime?: BuildingTime;
 };
 
 const BATCH: Frequency[] = ['hourly', 'daily', 'weekly'];
@@ -57,6 +60,19 @@ export const TEMPLATES: Record<TemplateId, Template> = {
     runOptions: ['serverless-job', 'classic-job', 'dbt', 'serverless-pipeline', 'classic-pipeline'],
     pipelineEdition: 'core',
     asksSourceKind: false,
+  },
+  'visual-prep': {
+    id: 'visual-prep',
+    name: 'Prepare data visually (Lakeflow Designer)',
+    description: 'Analysts build data prep on a drag-and-drop canvas, then schedule it to run.',
+    example: 'Finance cleans and joins monthly spreadsheets without writing code.',
+    defaults: { dataVolume: 'small', frequency: 'daily', complexity: 'moderate' },
+    frequencies: BATCH,
+    // Scheduled Visual Data Preps run as a job task, stored as a notebook.
+    runOptions: ['serverless-job', 'classic-job'],
+    pipelineEdition: 'core',
+    asksSourceKind: false,
+    buildingTime: { people: 2, hoursPerWeek: 3 },
   },
   realtime: {
     id: 'realtime',
@@ -99,6 +115,7 @@ export function newDataPipeline(templateId: TemplateId, id: string): DataPipelin
     templateId,
     ...template.defaults,
     sourceKind: 'database',
+    ...(template.buildingTime && { buildingTime: { ...template.buildingTime } }),
     details: {},
   };
 }

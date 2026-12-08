@@ -32,6 +32,10 @@ _Avoid_: Estimate, projection
 A Workload that moves or transforms data, such as copying a business system into Databricks or building reporting tables.
 _Avoid_: Pipeline (on its own), ETL job, workflow
 
+**Visual Data Prep**:
+A Data Pipeline built on Lakeflow Designer's drag-and-drop canvas instead of in code.
+_Avoid_: Designer flow, no-code pipeline
+
 **Template**:
 A pre-filled description of a common Workload that a Project Owner starts from and then adjusts.
 _Avoid_: Preset, example
@@ -51,6 +55,10 @@ _Avoid_: Difficulty, intensity
 **Run Length**:
 How long one run of a Workload takes from start to finish.
 _Avoid_: Runtime (that is a Databricks software version), duration
+
+**Building Time**:
+Hours people spend building and previewing a Workload on general-purpose compute, billed separately from its scheduled runs.
+_Avoid_: Development time, authoring, interactive time
 
 **Assumption**:
 A value in an Estimate the calculator worked out rather than being told, such as Run Length; replacing it with a known value narrows the Cost Range.

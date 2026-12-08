@@ -27,6 +27,10 @@
   "managedIngestion": {
     "databaseGateway": { "instance": "m6id.xlarge", "nodes": 1, "price": "dltCore" }
   },
+  "buildingTime": {
+    "dbuPerHour": 2.0,
+    "costRange": { "low": 0.5, "high": 2.0 }
+  },
   "notForContinuous": ["serverless-job", "dbt", "managed-ingestion"],
   "costRange": {
     "nothingKnown": { "low": 0.6, "high": 1.8 },
@@ -40,6 +44,7 @@
     "serverless": "Serverless uses about dbuPerClassicDbu DBUs for every DBU the equivalent Classic cluster would use, because it runs Photon, and finishes in runLengthFactor of the time with no start-up wait.",
     "sqlWarehouse": "dbt sends its SQL to a serverless SQL warehouse, which stays on idleMinutesAfterRun before shutting down. The small job compute that runs dbt itself is not included.",
     "managedIngestion": "Copying from a database with Lakeflow Connect needs an always-on gateway on Classic compute. Cloud apps (SaaS) don't.",
+    "buildingTime": "While people build and preview on serverless general-purpose compute, about dbuPerHour DBUs per person per hour. Hard to predict, so it has its own wider Cost Range.",
     "notForContinuous": "Run Options not offered for always-running Data Pipelines.",
     "costRange": "Multipliers on the Most Likely Cost, depending on how much an Engineer has entered."
   }

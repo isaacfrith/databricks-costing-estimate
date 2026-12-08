@@ -22,7 +22,7 @@ type Props = {
 export function DataPipelineCard({ cost, aud, snapshot, rules, dispatch, onDuplicate }: Props) {
   const p = cost.dataPipeline;
   const template = TEMPLATES[p.templateId];
-  const { chosen } = cost;
+  const building = p.buildingTime;
   const update = (patch: Extract<Action, { type: 'update-data-pipeline' }>['patch']) =>
     dispatch({ type: 'update-data-pipeline', id: p.id, patch });
   const name = (question: string) => `${p.id}-${question}`;
@@ -43,11 +43,11 @@ export function DataPipelineCard({ cost, aud, snapshot, rules, dispatch, onDupli
         </div>
         <div className="pipeline-cost">
           <span className="pipeline-total">
-            {aud(chosen.totalUsd)}
+            {aud(cost.totalUsd)}
             <span className="per"> / month</span>
           </span>
           <span className="muted small">
-            likely {aud(chosen.lowUsd)} to {aud(chosen.highUsd)}
+            likely {aud(cost.lowUsd)} to {aud(cost.highUsd)}
           </span>
         </div>
         <button type="button" className="text-button" onClick={onDuplicate}>
@@ -106,9 +106,49 @@ export function DataPipelineCard({ cost, aud, snapshot, rules, dispatch, onDupli
         )}
       </div>
 
-      {chosen.warnings.length > 0 && (
+      {template.buildingTime && building && (
+        <fieldset className="choice building-time">
+          <legend>Building Time</legend>
+          <div className="building-fields">
+            <div className="field">
+              <label htmlFor={name('builders')}>People building or changing it</label>
+              <input
+                id={name('builders')}
+                type="number"
+                min="0"
+                step="1"
+                inputMode="numeric"
+                value={building.people}
+                onChange={(e) =>
+                  update({ buildingTime: { ...building, people: Math.max(0, Math.round(Number(e.target.value) || 0)) } })
+                }
+              />
+            </div>
+            <div className="field">
+              <label htmlFor={name('building-hours')}>Hours each per week</label>
+              <input
+                id={name('building-hours')}
+                type="number"
+                min="0"
+                step="0.5"
+                inputMode="decimal"
+                value={building.hoursPerWeek}
+                onChange={(e) =>
+                  update({ buildingTime: { ...building, hoursPerWeek: Math.min(168, Math.max(0, Number(e.target.value) || 0)) } })
+                }
+              />
+            </div>
+          </div>
+          <p className="hint">
+            Time on the Designer canvas building and previewing. It’s billed separately from the scheduled runs, at a
+            higher rate.
+          </p>
+        </fieldset>
+      )}
+
+      {cost.chosen.warnings.length > 0 && (
         <ul className="warnings" role="status">
-          {chosen.warnings.map((w) => (
+          {cost.chosen.warnings.map((w) => (
             <li key={w}>{w}</li>
           ))}
         </ul>

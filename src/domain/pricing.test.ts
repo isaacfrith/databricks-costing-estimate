@@ -4,6 +4,7 @@ import {
   applicableRunOptions,
   cheapestOption,
   chosenRunOption,
+  priceBuildingTime,
   priceDataPipeline,
   priceEstimate,
   priceRunOption,
@@ -134,6 +135,42 @@ describe('known values', () => {
     expect(band({ workers: 4 })).toEqual([0.7, 1.6]);
     expect(band({ runLengthMinutes: 25 })).toEqual([0.8, 1.4]);
     expect(band({ runLengthMinutes: 25, workers: 4 })).toEqual([0.9, 1.1]);
+  });
+});
+
+describe('Building Time', () => {
+  // Visual Data Prep defaults: small, daily, some joins; 2 people × 3 hours a week.
+  const visualPrep = pipeline({ templateId: 'visual-prep' });
+
+  it('prices people building and previewing at the serverless general-purpose rate', () => {
+    // 2 × 3 h × 30.4 / 7 = 26.0571 h × 2 DBU/hr × $0.83
+    const cost = priceBuildingTime(visualPrep, testInputs);
+    expect(cost?.hoursPerMonth).toBeCloseTo(26.057143, 5);
+    expect(cost?.totalUsd).toBeCloseTo(43.254857, 5);
+    expect(cost?.lowUsd).toBeCloseTo(43.254857 * 0.5, 5);
+    expect(cost?.highUsd).toBeCloseTo(43.254857 * 2, 5);
+  });
+
+  it('adds Building Time to the Data Pipeline on top of its scheduled runs', () => {
+    // Scheduled Serverless Job: 10 × 0.6 = 6 min × 30.4 = 3.04 h × (3 × 0.76 × 2) DBU/hr × $0.39 = 5.406336
+    const cost = priceDataPipeline(visualPrep, testInputs);
+    expect(cost.chosen.runOption).toBe('serverless-job');
+    expect(cost.chosen.totalUsd).toBeCloseTo(5.406336, 5);
+    expect(cost.totalUsd).toBeCloseTo(5.406336 + 43.254857, 5);
+    expect(cost.lowUsd).toBeCloseTo(5.406336 * 0.6 + 43.254857 * 0.5, 5);
+    expect(cost.highUsd).toBeCloseTo(5.406336 * 1.8 + 43.254857 * 2, 5);
+    expect(cost.awsUsd).toBe(0);
+  });
+
+  it('only applies when someone is building', () => {
+    expect(priceBuildingTime({ ...visualPrep, buildingTime: { people: 0, hoursPerWeek: 3 } }, testInputs)).toBeNull();
+    expect(priceBuildingTime(dailyTransform, testInputs)).toBeNull();
+  });
+
+  it('is included in the Estimate total and in the cheapest total', () => {
+    const cost = priceEstimate({ name: '', dataPipelines: [visualPrep] }, testInputs);
+    expect(cost.totalUsd).toBeCloseTo(48.661193, 5);
+    expect(cost.cheapestTotalUsd).toBeCloseTo(48.661193, 5);
   });
 });
 

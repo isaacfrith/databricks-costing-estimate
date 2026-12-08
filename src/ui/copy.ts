@@ -57,6 +57,7 @@ const WHAT_IT_DOES: Record<TemplateId, (p: DataPipeline) => string> = {
   'copy-system': (p) => (p.sourceKind === 'app' ? 'Copies a cloud app' : 'Copies a database'),
   'load-files': () => 'Loads arriving files',
   transform: () => 'Builds reporting tables',
+  'visual-prep': () => 'Prepares data visually',
   realtime: () => 'Streams data continuously',
   custom: () => 'Custom data work',
 };
@@ -70,5 +71,7 @@ export function describeDataPipeline(p: DataPipeline): string {
     FREQUENCY_COPY[p.frequency].label.toLowerCase(),
   ];
   if (!continuous) parts.push(COMPLEXITY_COPY[p.complexity].label.toLowerCase());
+  const { people = 0, hoursPerWeek = 0 } = p.buildingTime ?? {};
+  if (people > 0 && hoursPerWeek > 0) parts.push(`${people} building ${hoursPerWeek} h a week`);
   return parts.join(' · ');
 }

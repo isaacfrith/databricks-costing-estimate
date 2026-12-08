@@ -10,7 +10,7 @@ type Props = {
 };
 
 export function EstimateSummary({ name, cost, aud, usd, onRename }: Props) {
-  const largest = Math.max(...cost.dataPipelines.map((d) => d.chosen.totalUsd), 1);
+  const largest = Math.max(...cost.dataPipelines.map((d) => d.totalUsd), 1);
 
   return (
     <section className="card summary" aria-label="Estimate total">
@@ -57,7 +57,7 @@ export function EstimateSummary({ name, cost, aud, usd, onRename }: Props) {
           </dl>
 
           <ul className="breakdown" aria-label="Cost by Data Pipeline">
-            {cost.dataPipelines.map(({ dataPipeline: p, chosen }) => (
+            {cost.dataPipelines.map(({ dataPipeline: p, totalUsd }) => (
               <li key={p.id}>
                 <a href={`#${p.id}`} onClick={(e) => {
                   e.preventDefault();
@@ -65,9 +65,9 @@ export function EstimateSummary({ name, cost, aud, usd, onRename }: Props) {
                 }}>
                   {p.name || TEMPLATES[p.templateId].name}
                 </a>
-                <span className="breakdown-amount">{aud(chosen.totalUsd)}</span>
+                <span className="breakdown-amount">{aud(totalUsd)}</span>
                 <span className="breakdown-bar" aria-hidden="true">
-                  <span style={{ width: `${(chosen.totalUsd / largest) * 100}%` }} />
+                  <span style={{ width: `${(totalUsd / largest) * 100}%` }} />
                 </span>
               </li>
             ))}

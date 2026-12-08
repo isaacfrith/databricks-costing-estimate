@@ -14,6 +14,7 @@ describe('share links', () => {
       name: 'Churn data product — Q3 ✓',
       dataPipelines: [
         pipeline({ templateId: 'copy-system', name: 'Salesforce', sourceKind: 'app' }),
+        pipeline({ templateId: 'visual-prep', buildingTime: { people: 4, hoursPerWeek: 2.5 } }),
         pipeline({
           templateId: 'transform',
           details: { lockedRunOption: 'dbt', runLengthMinutes: 25, sqlWarehouseSize: 'Small', photon: false },
@@ -61,5 +62,21 @@ describe('share links', () => {
     expect(p.frequency).toBe('continuous'); // the only Frequency a near-real-time feed allows
     expect(p.dataVolume).toBe('medium');
     expect(p.details).toEqual({ lockedRunOption: 'classic-job' });
+  });
+
+  it('keeps Building Time only for Templates that ask about it', () => {
+    const decoded = decodeEstimate(
+      encodeRaw({
+        v: 1,
+        dataPipelines: [
+          { templateId: 'visual-prep', buildingTime: { people: 3, hoursPerWeek: 999 } },
+          { templateId: 'transform', buildingTime: { people: 3, hoursPerWeek: 2 } },
+        ],
+      }),
+      newId,
+    );
+    const [visual, transform] = decoded!.estimate.dataPipelines;
+    expect(visual.buildingTime).toEqual({ people: 3, hoursPerWeek: 0 });
+    expect(transform.buildingTime).toBeUndefined();
   });
 });

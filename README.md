@@ -2,6 +2,8 @@
 
 A plain-language calculator that tells a Project Owner roughly what planned Databricks data work will cost each month, without needing to know DBUs, instance types or cluster sizes. Answer a few questions per Data Pipeline (how much data, how often, how much processing), and it prices every way the work could run, side by side, as a Cost Range around a Most Likely Cost, in AUD with USD alongside.
 
+A Visual Data Prep (built in Lakeflow Designer) also counts Building Time: the hours people spend building and previewing it on serverless general-purpose compute, priced as its own line on top of its scheduled runs.
+
 It's a static site with no backend and no workspace access ([ADR 0001](docs/adr/0001-standalone-calculator-no-workspace-access.md)). The whole Estimate lives in the URL, so the address bar is the share link.
 
 Vocabulary is defined in [GLOSSARY.md](GLOSSARY.md).

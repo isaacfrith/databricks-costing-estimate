@@ -23,6 +23,12 @@ export function RunOptionComparison({ cost, aud, onUse }: Props) {
         The same work priced each way Databricks can run it. Your engineers will pick one, so the total uses the
         suggested option until someone chooses.
       </p>
+      {cost.buildingTime && (
+        <p className="saving-note">
+          Plus Building Time of <strong>{aud(cost.buildingTime.totalUsd)}</strong> a month (likely{' '}
+          {aud(cost.buildingTime.lowUsd)} to {aud(cost.buildingTime.highUsd)}), whichever way the scheduled runs go.
+        </p>
+      )}
       <ul className="options">
         {cost.options.map((o) => {
           const inUse = o.runOption === cost.chosen.runOption;

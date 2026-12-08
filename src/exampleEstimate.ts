@@ -12,6 +12,7 @@ export function exampleEstimate(newId: () => string): Estimate {
       make(newDataPipeline('copy-system', newId()), { name: 'Customers from Salesforce', sourceKind: 'app', dataVolume: 'small' }),
       make(newDataPipeline('load-files', newId()), { name: 'Partner sales files', dataVolume: 'small' }),
       make(newDataPipeline('transform', newId()), { name: 'Churn reporting tables' }),
+      make(newDataPipeline('visual-prep', newId()), { name: 'Marketing list clean-up', frequency: 'weekly' }),
     ],
   };
 }

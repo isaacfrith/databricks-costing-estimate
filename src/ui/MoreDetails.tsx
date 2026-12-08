@@ -162,9 +162,15 @@ export function MoreDetails({ cost, snapshot, rules, onChange, onReset }: Props)
       </div>
 
       <div className="assumptions">
-        <h4>What {RUN_OPTION_LABELS[cost.chosen.runOption]} is priced on</h4>
+        <h4>What this cost is based on ({RUN_OPTION_LABELS[cost.chosen.runOption]})</h4>
         <ul>
           {cost.chosen.assumptions.map((a) => (
+            <li key={a.label}>
+              <span className={a.known ? 'tag tag-known' : 'tag tag-assumed'}>{a.known ? 'Known' : 'Assumed'}</span>
+              <span className="assumption-label">{a.label}:</span> {a.value}
+            </li>
+          ))}
+          {cost.buildingTime?.assumptions.map((a) => (
             <li key={a.label}>
               <span className={a.known ? 'tag tag-known' : 'tag tag-assumed'}>{a.known ? 'Known' : 'Assumed'}</span>
               <span className="assumption-label">{a.label}:</span> {a.value}

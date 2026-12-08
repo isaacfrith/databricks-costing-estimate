@@ -28,6 +28,10 @@ export type RulesOfThumb = {
   managedIngestion: {
     databaseGateway: { instance: string; nodes: number; price: DbuPriceKey };
   };
+  buildingTime: {
+    dbuPerHour: number;
+    costRange: RangeBand;
+  };
   notForContinuous: RunOptionId[];
   costRange: {
     nothingKnown: RangeBand;

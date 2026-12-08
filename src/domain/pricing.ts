@@ -22,10 +22,27 @@ export type RunOptionCost = {
   warnings: string[];
 };
 
+/** What people building and previewing a Data Pipeline cost, separate from its scheduled runs. */
+export type BuildingTimeCost = {
+  databricksUsd: number;
+  totalUsd: number;
+  lowUsd: number;
+  highUsd: number;
+  hoursPerMonth: number;
+  assumptions: Assumption[];
+};
+
 export type DataPipelineCost = {
   dataPipeline: DataPipeline;
   options: RunOptionCost[];
   chosen: RunOptionCost;
+  buildingTime: BuildingTimeCost | null;
+  /** The chosen Run Option plus any Building Time. */
+  databricksUsd: number;
+  awsUsd: number;
+  totalUsd: number;
+  lowUsd: number;
+  highUsd: number;
 };
 
 export type EstimateCost = {
@@ -240,22 +257,66 @@ export function cheapestOption(cost: DataPipelineCost): RunOptionCost {
   return cost.options.reduce((best, o) => (o.totalUsd < best.totalUsd ? o : best));
 }
 
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
+/** Building Time is billed at the serverless general-purpose rate, whatever Run Option the scheduled runs use. */
+export function priceBuildingTime(p: DataPipeline, inputs: PricingInputs): BuildingTimeCost | null {
+  const { snapshot, rules } = inputs;
+  const { people = 0, hoursPerWeek = 0 } = p.buildingTime ?? {};
+  if (people <= 0 || hoursPerWeek <= 0) return null;
+  const hoursPerMonth = (people * hoursPerWeek * rules.daysPerMonth) / 7;
+  const totalUsd = hoursPerMonth * rules.buildingTime.dbuPerHour * snapshot.usdPerDbu.interactiveServerless;
+  return {
+    databricksUsd: totalUsd,
+    totalUsd,
+    lowUsd: totalUsd * rules.buildingTime.costRange.low,
+    highUsd: totalUsd * rules.buildingTime.costRange.high,
+    hoursPerMonth,
+    assumptions: [
+      {
+        label: 'Building Time',
+        value: `${plural(people, 'person')} × ${plural(hoursPerWeek, 'hour')} a week, about ${Math.round(hoursPerMonth)} hours a month`,
+        known: true,
+      },
+      {
+        label: 'Serverless general-purpose usage',
+        value: `about ${round1(rules.buildingTime.dbuPerHour)} DBUs per person per hour while building`,
+        known: false,
+      },
+    ],
+  };
+}
+
 export function priceDataPipeline(p: DataPipeline, inputs: PricingInputs): DataPipelineCost {
   const options = applicableRunOptions(p, inputs.rules).map((o) => priceRunOption(p, o, inputs));
   const chosenId = chosenRunOption(p, inputs.rules);
-  return { dataPipeline: p, options, chosen: options.find((o) => o.runOption === chosenId) as RunOptionCost };
+  const chosen = options.find((o) => o.runOption === chosenId) as RunOptionCost;
+  const buildingTime = priceBuildingTime(p, inputs);
+  const plus = (pick: (c: RunOptionCost | BuildingTimeCost) => number) =>
+    pick(chosen) + (buildingTime ? pick(buildingTime) : 0);
+  return {
+    dataPipeline: p,
+    options,
+    chosen,
+    buildingTime,
+    databricksUsd: plus((c) => c.databricksUsd),
+    awsUsd: chosen.awsUsd,
+    totalUsd: plus((c) => c.totalUsd),
+    lowUsd: plus((c) => c.lowUsd),
+    highUsd: plus((c) => c.highUsd),
+  };
 }
 
 export function priceEstimate(estimate: Estimate, inputs: PricingInputs): EstimateCost {
   const dataPipelines = estimate.dataPipelines.map((p) => priceDataPipeline(p, inputs));
-  const sum = (pick: (c: RunOptionCost) => number) => dataPipelines.reduce((t, d) => t + pick(d.chosen), 0);
+  const sum = (pick: (d: DataPipelineCost) => number) => dataPipelines.reduce((t, d) => t + pick(d), 0);
   return {
     dataPipelines,
-    databricksUsd: sum((c) => c.databricksUsd),
-    awsUsd: sum((c) => c.awsUsd),
-    totalUsd: sum((c) => c.totalUsd),
-    lowUsd: sum((c) => c.lowUsd),
-    highUsd: sum((c) => c.highUsd),
-    cheapestTotalUsd: dataPipelines.reduce((t, d) => t + cheapestOption(d).totalUsd, 0),
+    databricksUsd: sum((d) => d.databricksUsd),
+    awsUsd: sum((d) => d.awsUsd),
+    totalUsd: sum((d) => d.totalUsd),
+    lowUsd: sum((d) => d.lowUsd),
+    highUsd: sum((d) => d.highUsd),
+    cheapestTotalUsd: sum((d) => cheapestOption(d).totalUsd + (d.buildingTime?.totalUsd ?? 0)),
   };
 }

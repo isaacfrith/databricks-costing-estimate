@@ -18,6 +18,8 @@ export const testSnapshot: PriceSnapshot = {
     dltServerless: 0.39,
     sqlServerless: 0.95,
     lakeflowConnect: 0.39,
+    interactiveServerless: 0.83,
+    allPurpose: 0.55,
   },
   sqlWarehouseDbuPerHour: {
     '2X-Small': 4,
@@ -62,6 +64,7 @@ export const testRules: RulesOfThumb = {
     idleMinutesAfterRun: 10,
   },
   managedIngestion: { databaseGateway: { instance: 'm6id.xlarge', nodes: 1, price: 'dltCore' } },
+  buildingTime: { dbuPerHour: 2, costRange: { low: 0.5, high: 2 } },
   notForContinuous: ['serverless-job', 'dbt', 'managed-ingestion'],
   costRange: {
     nothingKnown: { low: 0.6, high: 1.8 },

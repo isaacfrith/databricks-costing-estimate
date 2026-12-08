@@ -27,7 +27,7 @@ export const PIPELINE_EDITIONS = ['core', 'pro', 'advanced'] as const;
 /** Edition of a Classic Declarative Pipeline. */
 export type PipelineEdition = (typeof PIPELINE_EDITIONS)[number];
 
-export const TEMPLATE_IDS = ['copy-system', 'load-files', 'transform', 'realtime', 'custom'] as const;
+export const TEMPLATE_IDS = ['copy-system', 'load-files', 'transform', 'visual-prep', 'realtime', 'custom'] as const;
 export type TemplateId = (typeof TEMPLATE_IDS)[number];
 
 /** Known values an Engineer has entered; each one replaces an Assumption. */
@@ -42,6 +42,9 @@ export type Details = {
   pipelineEdition?: PipelineEdition;
 };
 
+/** Building Time: people building and previewing a Workload, and hours each spends a week. */
+export type BuildingTime = { people: number; hoursPerWeek: number };
+
 export type DataPipeline = {
   id: string;
   name: string;
@@ -50,6 +53,8 @@ export type DataPipeline = {
   frequency: Frequency;
   complexity: Complexity;
   sourceKind: SourceKind;
+  /** Only for Templates that ask about Building Time. */
+  buildingTime?: BuildingTime;
   details: Details;
 };
 

@@ -14,7 +14,9 @@
     "dltAdvanced": 0.36,
     "dltServerless": 0.39,
     "sqlServerless": 0.95,
-    "lakeflowConnect": 0.39
+    "lakeflowConnect": 0.39,
+    "interactiveServerless": 0.83,
+    "allPurpose": 0.55
   },
   "sqlWarehouseDbuPerHour": {
     "2X-Small": 4,
