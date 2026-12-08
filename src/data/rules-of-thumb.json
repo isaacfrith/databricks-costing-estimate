@@ -1,0 +1,46 @@
+{
+  "lastReviewed": "2026-12-09",
+  "status": "Initial draft, not yet calibrated against real pipelines.",
+  "daysPerMonth": 30.4,
+  "classic": {
+    "defaultInstance": "m6id.xlarge",
+    "workersByDataVolume": { "small": 2, "medium": 4, "large": 8, "veryLarge": 16 },
+    "continuousWorkersByDataVolume": { "small": 1, "medium": 2, "large": 4, "veryLarge": 8 },
+    "startupMinutesPerRun": 5,
+    "photonRunLengthFactor": 0.5
+  },
+  "runLengthMinutes": {
+    "small": { "simple": 5, "moderate": 10, "heavy": 20 },
+    "medium": { "simple": 10, "moderate": 20, "heavy": 40 },
+    "large": { "simple": 20, "moderate": 40, "heavy": 80 },
+    "veryLarge": { "simple": 40, "moderate": 80, "heavy": 160 }
+  },
+  "serverless": {
+    "dbuPerClassicDbu": 2.0,
+    "runLengthFactor": 0.6
+  },
+  "sqlWarehouse": {
+    "sizeByDataVolume": { "small": "2X-Small", "medium": "X-Small", "large": "Small", "veryLarge": "Medium" },
+    "runLengthFactor": 0.6,
+    "idleMinutesAfterRun": 10
+  },
+  "managedIngestion": {
+    "databaseGateway": { "instance": "m6id.xlarge", "nodes": 1, "price": "dltCore" }
+  },
+  "notForContinuous": ["serverless-job", "dbt", "managed-ingestion"],
+  "costRange": {
+    "nothingKnown": { "low": 0.6, "high": 1.8 },
+    "computeKnown": { "low": 0.7, "high": 1.6 },
+    "runLengthKnown": { "low": 0.8, "high": 1.4 },
+    "everythingKnown": { "low": 0.9, "high": 1.1 }
+  },
+  "notes": {
+    "classic": "Run Length is for a cluster of the default instance without Photon. A cluster has one driver plus the workers, all the same instance type. Clusters take a few minutes to start, and that time is billed.",
+    "runLengthMinutes": "Minutes per run on Classic compute, by Data Volume and Complexity.",
+    "serverless": "Serverless uses about dbuPerClassicDbu DBUs for every DBU the equivalent Classic cluster would use, because it runs Photon, and finishes in runLengthFactor of the time with no start-up wait.",
+    "sqlWarehouse": "dbt sends its SQL to a serverless SQL warehouse, which stays on idleMinutesAfterRun before shutting down. The small job compute that runs dbt itself is not included.",
+    "managedIngestion": "Copying from a database with Lakeflow Connect needs an always-on gateway on Classic compute. Cloud apps (SaaS) don't.",
+    "notForContinuous": "Run Options not offered for always-running Data Pipelines.",
+    "costRange": "Multipliers on the Most Likely Cost, depending on how much an Engineer has entered."
+  }
+}

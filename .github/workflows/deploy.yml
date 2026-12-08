@@ -1,0 +1,77 @@
+name: Refresh prices and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Mondays 07:00 Sydney time (AEDT)
+    - cron: '0 20 * * 0'
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Weekly: rebuild the Price Snapshot and commit it if anything changed.
+  # If a source changes format, this job fails and the live site keeps its last good prices.
+  refresh-prices:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run refresh-prices
+      - run: npm test
+      - name: Commit the new Price Snapshot
+        run: |
+          if git diff --quiet -- src/data/price-snapshot.json; then
+            echo "Prices unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Price Snapshot" -- src/data/price-snapshot.json
+          git push
+
+  build:
+    needs: refresh-prices
+    if: always() && (needs.refresh-prices.result == 'success' || needs.refresh-prices.result == 'skipped')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Pick up the snapshot commit the refresh job may have just pushed.
+          ref: ${{ github.ref }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,3893 @@
+{
+  "asOf": "2026-12-09",
+  "basis": {
+    "cloud": "AWS",
+    "region": "ap-southeast-2",
+    "regionName": "Sydney",
+    "plan": "Premium"
+  },
+  "usdPerDbu": {
+    "jobsCompute": 0.15,
+    "jobsServerless": 0.39,
+    "dltCore": 0.2,
+    "dltPro": 0.25,
+    "dltAdvanced": 0.36,
+    "dltServerless": 0.39,
+    "sqlServerless": 0.95,
+    "lakeflowConnect": 0.39
+  },
+  "sqlWarehouseDbuPerHour": {
+    "2X-Small": 4,
+    "X-Small": 6,
+    "Small": 12,
+    "Medium": 24,
+    "Large": 40,
+    "X-Large": 80,
+    "2X-Large": 144,
+    "3X-Large": 272,
+    "4X-Large": 528
+  },
+  "instances": {
+    "c4.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 15,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.522
+    },
+    "c4.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 30,
+      "dbuPerHour": 2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.042
+    },
+    "c4.8xlarge": {
+      "vcpu": 36,
+      "memoryGb": 60,
+      "dbuPerHour": 4,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.085
+    },
+    "c5.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.21,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.444
+    },
+    "c5.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 2.43,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.888
+    },
+    "c5.9xlarge": {
+      "vcpu": 36,
+      "memoryGb": 72,
+      "dbuPerHour": 5.46,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.998
+    },
+    "c5.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 7.28,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.664
+    },
+    "c5.18xlarge": {
+      "vcpu": 72,
+      "memoryGb": 144,
+      "dbuPerHour": 10.92,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.996
+    },
+    "c5.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 14.56,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.328
+    },
+    "c5.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.61,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.222
+    },
+    "c5a.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.21,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.4
+    },
+    "c5a.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 2.43,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.8
+    },
+    "c5a.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 4.86,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.6
+    },
+    "c5a.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 7.28,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.4
+    },
+    "c5a.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 9.72,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.2
+    },
+    "c5a.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 14.56,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.8
+    },
+    "c5a.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.61,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2
+    },
+    "c5ad.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.37,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.452
+    },
+    "c5ad.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 2.74,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.904
+    },
+    "c5ad.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 5.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.808
+    },
+    "c5ad.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 8.22,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.712
+    },
+    "c5ad.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 10.96,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.616
+    },
+    "c5ad.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 16.44,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.424
+    },
+    "c5ad.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.69,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.226
+    },
+    "c5d.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.21,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.504
+    },
+    "c5d.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 2.43,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.008
+    },
+    "c5d.9xlarge": {
+      "vcpu": 36,
+      "memoryGb": 72,
+      "dbuPerHour": 5.46,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.268
+    },
+    "c5d.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 7.28,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.024
+    },
+    "c5d.18xlarge": {
+      "vcpu": 72,
+      "memoryGb": 144,
+      "dbuPerHour": 10.92,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.536
+    },
+    "c5d.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 14.56,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 6.048
+    },
+    "c5d.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.61,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.252
+    },
+    "c5n.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 21,
+      "dbuPerHour": 1.55,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.564
+    },
+    "c5n.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 42,
+      "dbuPerHour": 3.11,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.128
+    },
+    "c5n.9xlarge": {
+      "vcpu": 36,
+      "memoryGb": 96,
+      "dbuPerHour": 6.99,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.538
+    },
+    "c5n.18xlarge": {
+      "vcpu": 72,
+      "memoryGb": 192,
+      "dbuPerHour": 13.97,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.076
+    },
+    "c5n.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 11,
+      "dbuPerHour": 0.78,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.282
+    },
+    "c6g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.54,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.3552
+    },
+    "c6g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 3.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.7104
+    },
+    "c6g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 6.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.4208
+    },
+    "c6g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 9.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.1312
+    },
+    "c6g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 12.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.8416
+    },
+    "c6g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.77,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1776
+    },
+    "c6gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.54,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.404
+    },
+    "c6gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 3.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.808
+    },
+    "c6gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 6.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.616
+    },
+    "c6gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 9.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.424
+    },
+    "c6gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 12.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.232
+    },
+    "c6gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.77,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.202
+    },
+    "c6i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.39,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.444
+    },
+    "c6i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 2.78,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.888
+    },
+    "c6i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 5.56,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.776
+    },
+    "c6i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 8.34,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.664
+    },
+    "c6i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 11.13,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.552
+    },
+    "c6i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 16.69,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.328
+    },
+    "c6i.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 256,
+      "dbuPerHour": 22.25,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.104
+    },
+    "c6i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.7,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.222
+    },
+    "c6id.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.39,
+      "photonDbuPerHour": 4.031,
+      "ec2UsdPerHour": 0.5292
+    },
+    "c6id.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 2.78,
+      "photonDbuPerHour": 8.062,
+      "ec2UsdPerHour": 1.0584
+    },
+    "c6id.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 5.56,
+      "photonDbuPerHour": 16.124,
+      "ec2UsdPerHour": 2.1168
+    },
+    "c6id.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 8.34,
+      "photonDbuPerHour": 24.186,
+      "ec2UsdPerHour": 3.1752
+    },
+    "c6id.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 11.13,
+      "photonDbuPerHour": 32.277,
+      "ec2UsdPerHour": 4.2336
+    },
+    "c6id.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 16.69,
+      "photonDbuPerHour": 48.401,
+      "ec2UsdPerHour": 6.3504
+    },
+    "c6id.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 256,
+      "dbuPerHour": 22.25,
+      "photonDbuPerHour": 64.525,
+      "ec2UsdPerHour": 8.4672
+    },
+    "c6id.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.7,
+      "photonDbuPerHour": 2.03,
+      "ec2UsdPerHour": 0.2646
+    },
+    "c6in.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.39,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.5922
+    },
+    "c6in.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 2.78,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.1844
+    },
+    "c6in.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 5.56,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.3688
+    },
+    "c6in.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 8.34,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.5532
+    },
+    "c6in.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 11.13,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.7376
+    },
+    "c6in.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 16.69,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.1064
+    },
+    "c6in.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 256,
+      "dbuPerHour": 22.25,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 9.4752
+    },
+    "c6in.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.7,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2961
+    },
+    "c7g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.81,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.3774
+    },
+    "c7g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 3.62,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.7549
+    },
+    "c7g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 7.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.5098
+    },
+    "c7g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 10.86,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.2646
+    },
+    "c7g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 14.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.0195
+    },
+    "c7g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.9,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1887
+    },
+    "c7gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.81,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.4763
+    },
+    "c7gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 3.62,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.9526
+    },
+    "c7gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 7.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.9053
+    },
+    "c7gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 10.86,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.8579
+    },
+    "c7gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 14.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.8106
+    },
+    "c7gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.9,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2382
+    },
+    "c7i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.53,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.4662
+    },
+    "c7i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 3.06,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.9324
+    },
+    "c7i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 6.12,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.8648
+    },
+    "c7i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 9.18,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.7972
+    },
+    "c7i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 12.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.7296
+    },
+    "c7i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 18.36,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.5944
+    },
+    "c7i.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 384,
+      "dbuPerHour": 36.72,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 11.1888
+    },
+    "c7i.large": {
+      "vcpu": 2,
+      "memoryGb": 4,
+      "dbuPerHour": 0.38,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.11655
+    },
+    "c7i.metal-24xl": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 18.36,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.5944
+    },
+    "c7i.metal-48xl": {
+      "vcpu": 192,
+      "memoryGb": 384,
+      "dbuPerHour": 36.72,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 11.1888
+    },
+    "c7i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.77,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2331
+    },
+    "c8g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.89,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.4152
+    },
+    "c8g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 3.78,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.8304
+    },
+    "c8g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 7.57,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.6608
+    },
+    "c8g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 11.35,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.4912
+    },
+    "c8g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 15.14,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.3216
+    },
+    "c8g.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 22.7,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.9824
+    },
+    "c8g.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 384,
+      "dbuPerHour": 45.41,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 9.9648
+    },
+    "c8g.large": {
+      "vcpu": 2,
+      "memoryGb": 4,
+      "dbuPerHour": 0.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1038
+    },
+    "c8g.medium": {
+      "vcpu": 1,
+      "memoryGb": 2,
+      "dbuPerHour": 0.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.0519
+    },
+    "c8g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.95,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2076
+    },
+    "c8gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 16,
+      "dbuPerHour": 1.89,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.5144
+    },
+    "c8gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 32,
+      "dbuPerHour": 3.78,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.0288
+    },
+    "c8gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 64,
+      "dbuPerHour": 7.57,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.0576
+    },
+    "c8gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 96,
+      "dbuPerHour": 11.35,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.0864
+    },
+    "c8gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 128,
+      "dbuPerHour": 15.14,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.1152
+    },
+    "c8gd.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 22.7,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 6.1728
+    },
+    "c8gd.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 384,
+      "dbuPerHour": 45.41,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 12.3456
+    },
+    "c8gd.large": {
+      "vcpu": 2,
+      "memoryGb": 4,
+      "dbuPerHour": 0.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1286
+    },
+    "c8gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 8,
+      "dbuPerHour": 0.95,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2572
+    },
+    "d3.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 3.2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.252
+    },
+    "d3.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 6.4,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.504
+    },
+    "d3.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 12.8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.00808
+    },
+    "d3.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.626
+    },
+    "d3en.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 3.36,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.318
+    },
+    "d3en.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 6.72,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.636
+    },
+    "d3en.6xlarge": {
+      "vcpu": 24,
+      "memoryGb": 96,
+      "dbuPerHour": 10.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.954
+    },
+    "d3en.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 13.44,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.27168
+    },
+    "d3en.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 20.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.90752
+    },
+    "d3en.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1.68,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.659
+    },
+    "g4dn.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.43,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.978
+    },
+    "g4dn.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 2.85,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.566
+    },
+    "g4dn.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 5.7,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.83
+    },
+    "g4dn.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 8.56,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.087
+    },
+    "g4dn.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 11.41,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.659
+    },
+    "g4dn.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.71,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.684
+    },
+    "g5.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.64,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.57584
+    },
+    "g5.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 2.2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.11152
+    },
+    "g5.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 3.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.18289
+    },
+    "g5.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 7.69,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.37473
+    },
+    "g5.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 5.55,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.32561
+    },
+    "g5.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 11.04,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 10.58882
+    },
+    "g5.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 22.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 21.17764
+    },
+    "g5.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1.36,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.308
+    },
+    "g6.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 2.13,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.27107
+    },
+    "g6.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 4.26,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.72042
+    },
+    "g6.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 8.52,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.61912
+    },
+    "g6.12xlarge": {
+      "vcpu": 96,
+      "memoryGb": 192,
+      "dbuPerHour": 6.09,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.98299
+    },
+    "g6.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 17.04,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.41652
+    },
+    "g6.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 17.66,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 8.67909
+    },
+    "g6.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 17.66,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 17.35817
+    },
+    "g6.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1.07,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.0464
+    },
+    "g7.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 10.07,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.2765
+    },
+    "g7.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 12.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.95531
+    },
+    "g7.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 16.33,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.31292
+    },
+    "g7.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 28.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 9.26823
+    },
+    "g7.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 56.97,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 18.53646
+    },
+    "g7.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 113.94,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 37.07292
+    },
+    "g7e.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 13.37,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.94771
+    },
+    "g7e.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 15.89,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.07078
+    },
+    "g7e.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 20.94,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 9.31693
+    },
+    "g7e.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 512,
+      "dbuPerHour": 32.94,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 14.65401
+    },
+    "g7e.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 1024,
+      "dbuPerHour": 65.88,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 29.30802
+    },
+    "g7e.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 2048,
+      "dbuPerHour": 131.77,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 58.61605
+    },
+    "i3.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 61,
+      "dbuPerHour": 2,
+      "photonDbuPerHour": 5.8,
+      "ec2UsdPerHour": 0.748
+    },
+    "i3.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 122,
+      "dbuPerHour": 4,
+      "photonDbuPerHour": 11.6,
+      "ec2UsdPerHour": 1.496
+    },
+    "i3.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 244,
+      "dbuPerHour": 8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.992
+    },
+    "i3.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 488,
+      "dbuPerHour": 16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.984
+    },
+    "i3.large": {
+      "vcpu": 2,
+      "memoryGb": 15,
+      "dbuPerHour": 0.75,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.187
+    },
+    "i3.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 31,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.374
+    },
+    "i3en.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.9,
+      "photonDbuPerHour": 8.41,
+      "ec2UsdPerHour": 1.084
+    },
+    "i3en.3xlarge": {
+      "vcpu": 12,
+      "memoryGb": 96,
+      "dbuPerHour": 4.35,
+      "photonDbuPerHour": 12.615,
+      "ec2UsdPerHour": 1.626
+    },
+    "i3en.6xlarge": {
+      "vcpu": 24,
+      "memoryGb": 192,
+      "dbuPerHour": 8.7,
+      "photonDbuPerHour": 25.23,
+      "ec2UsdPerHour": 3.252
+    },
+    "i3en.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 17.4,
+      "photonDbuPerHour": 50.46,
+      "ec2UsdPerHour": 6.504
+    },
+    "i3en.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 34.8,
+      "photonDbuPerHour": 100.92,
+      "ec2UsdPerHour": 13.008
+    },
+    "i3en.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.75,
+      "photonDbuPerHour": 2.175,
+      "ec2UsdPerHour": 0.271
+    },
+    "i3en.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.45,
+      "photonDbuPerHour": 4.205,
+      "ec2UsdPerHour": 0.542
+    },
+    "i4g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.48,
+      "photonDbuPerHour": 7.19,
+      "ec2UsdPerHour": 0.74052
+    },
+    "i4g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4.95,
+      "photonDbuPerHour": 14.36,
+      "ec2UsdPerHour": 1.48104
+    },
+    "i4g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 9.9,
+      "photonDbuPerHour": 28.71,
+      "ec2UsdPerHour": 2.96208
+    },
+    "i4g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 19.8,
+      "photonDbuPerHour": 57.42,
+      "ec2UsdPerHour": 5.92416
+    },
+    "i4g.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.62,
+      "photonDbuPerHour": 1.8,
+      "ec2UsdPerHour": 0.18513
+    },
+    "i4g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.24,
+      "photonDbuPerHour": 3.6,
+      "ec2UsdPerHour": 0.37026
+    },
+    "i4i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.75,
+      "photonDbuPerHour": 7.975,
+      "ec2UsdPerHour": 0.823
+    },
+    "i4i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 5.5,
+      "photonDbuPerHour": 15.95,
+      "ec2UsdPerHour": 1.646
+    },
+    "i4i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 11,
+      "photonDbuPerHour": 31.9,
+      "ec2UsdPerHour": 3.291
+    },
+    "i4i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 22,
+      "photonDbuPerHour": 63.8,
+      "ec2UsdPerHour": 6.582
+    },
+    "i4i.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 1024,
+      "dbuPerHour": 44,
+      "photonDbuPerHour": 127.6,
+      "ec2UsdPerHour": 13.1648
+    },
+    "i4i.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.69,
+      "photonDbuPerHour": 2.001,
+      "ec2UsdPerHour": 0.206
+    },
+    "i4i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.38,
+      "photonDbuPerHour": 4.002,
+      "ec2UsdPerHour": 0.411
+    },
+    "i7i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 3.9,
+      "photonDbuPerHour": 11.31,
+      "ec2UsdPerHour": 0.9051
+    },
+    "i7i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 7.8,
+      "photonDbuPerHour": 22.62,
+      "ec2UsdPerHour": 1.8102
+    },
+    "i7i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 15.6,
+      "photonDbuPerHour": 45.24,
+      "ec2UsdPerHour": 3.6203
+    },
+    "i7i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 23.4,
+      "photonDbuPerHour": 67.86,
+      "ec2UsdPerHour": 5.4305
+    },
+    "i7i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 31.2,
+      "photonDbuPerHour": 90.48,
+      "ec2UsdPerHour": 7.2406
+    },
+    "i7i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 46.8,
+      "photonDbuPerHour": 135.72,
+      "ec2UsdPerHour": 10.861
+    },
+    "i7i.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 93.6,
+      "photonDbuPerHour": 271.44,
+      "ec2UsdPerHour": 21.7219
+    },
+    "i7i.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.98,
+      "photonDbuPerHour": 2.84,
+      "ec2UsdPerHour": 0.2263
+    },
+    "i7i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.95,
+      "photonDbuPerHour": 5.65,
+      "ec2UsdPerHour": 0.4525
+    },
+    "i8g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 3.63,
+      "photonDbuPerHour": 10.527,
+      "ec2UsdPerHour": 0.8228
+    },
+    "i8g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 7.27,
+      "photonDbuPerHour": 21.083,
+      "ec2UsdPerHour": 1.6456
+    },
+    "i8g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 14.54,
+      "photonDbuPerHour": 42.166,
+      "ec2UsdPerHour": 3.2912
+    },
+    "i8g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 21.81,
+      "photonDbuPerHour": 63.249,
+      "ec2UsdPerHour": 4.9368
+    },
+    "i8g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 29.08,
+      "photonDbuPerHour": 84.332,
+      "ec2UsdPerHour": 6.5824
+    },
+    "i8g.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 43.61,
+      "photonDbuPerHour": 126.469,
+      "ec2UsdPerHour": 9.8736
+    },
+    "i8g.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 87.23,
+      "photonDbuPerHour": 252.967,
+      "ec2UsdPerHour": 19.7472
+    },
+    "i8g.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.91,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2057
+    },
+    "i8g.metal-24xl": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 49.56,
+      "photonDbuPerHour": 143.72,
+      "ec2UsdPerHour": 9.8736
+    },
+    "i8g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.82,
+      "photonDbuPerHour": 5.278,
+      "ec2UsdPerHour": 0.4114
+    },
+    "m4.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.5,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.5
+    },
+    "m4.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1
+    },
+    "m4.10xlarge": {
+      "vcpu": 40,
+      "memoryGb": 160,
+      "dbuPerHour": 8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.5
+    },
+    "m4.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 12,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4
+    },
+    "m4.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.4,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.125
+    },
+    "m4.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.75,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.25
+    },
+    "m5.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.37,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.48
+    },
+    "m5.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 2.74,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.96
+    },
+    "m5.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 5.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.92
+    },
+    "m5.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 8.23,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.88
+    },
+    "m5.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 10.96,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.84
+    },
+    "m5.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 16.46,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.76
+    },
+    "m5.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.34,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.12
+    },
+    "m5.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.69,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.24
+    },
+    "m5a.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.23,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.432
+    },
+    "m5a.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 2.46,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.864
+    },
+    "m5a.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 4.91,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.728
+    },
+    "m5a.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 7.37,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.592
+    },
+    "m5a.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 9.83,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.456
+    },
+    "m5a.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 14.74,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.184
+    },
+    "m5a.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.31,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.108
+    },
+    "m5a.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.61,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.216
+    },
+    "m5d.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.37,
+      "photonDbuPerHour": 3.973,
+      "ec2UsdPerHour": 0.568
+    },
+    "m5d.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 2.74,
+      "photonDbuPerHour": 7.946,
+      "ec2UsdPerHour": 1.136
+    },
+    "m5d.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 5.48,
+      "photonDbuPerHour": 15.892,
+      "ec2UsdPerHour": 2.272
+    },
+    "m5d.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 8.23,
+      "photonDbuPerHour": 23.867,
+      "ec2UsdPerHour": 3.408
+    },
+    "m5d.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 10.96,
+      "photonDbuPerHour": 31.784,
+      "ec2UsdPerHour": 4.544
+    },
+    "m5d.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 16.46,
+      "photonDbuPerHour": 47.734,
+      "ec2UsdPerHour": 6.816
+    },
+    "m5d.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.34,
+      "photonDbuPerHour": 0.986,
+      "ec2UsdPerHour": 0.142
+    },
+    "m5d.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.69,
+      "photonDbuPerHour": 2.001,
+      "ec2UsdPerHour": 0.284
+    },
+    "m5zn.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.826
+    },
+    "m5zn.3xlarge": {
+      "vcpu": 12,
+      "memoryGb": 48,
+      "dbuPerHour": 3,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.239
+    },
+    "m5zn.6xlarge": {
+      "vcpu": 24,
+      "memoryGb": 96,
+      "dbuPerHour": 6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.478
+    },
+    "m5zn.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 12,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.956
+    },
+    "m5zn.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.5,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2065
+    },
+    "m5zn.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.413
+    },
+    "m6g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.54,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.384
+    },
+    "m6g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.07,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.768
+    },
+    "m6g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 6.13,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.536
+    },
+    "m6g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 9.21,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.304
+    },
+    "m6g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 12.28,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.072
+    },
+    "m6g.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.39,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.096
+    },
+    "m6g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.77,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.192
+    },
+    "m6gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.54,
+      "photonDbuPerHour": 4.47,
+      "ec2UsdPerHour": 0.456
+    },
+    "m6gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.07,
+      "photonDbuPerHour": 8.9,
+      "ec2UsdPerHour": 0.912
+    },
+    "m6gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 6.13,
+      "photonDbuPerHour": 17.78,
+      "ec2UsdPerHour": 1.824
+    },
+    "m6gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 9.21,
+      "photonDbuPerHour": 26.71,
+      "ec2UsdPerHour": 2.736
+    },
+    "m6gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 12.28,
+      "photonDbuPerHour": 35.61,
+      "ec2UsdPerHour": 3.648
+    },
+    "m6gd.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.39,
+      "photonDbuPerHour": 1.13,
+      "ec2UsdPerHour": 0.114
+    },
+    "m6gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.77,
+      "photonDbuPerHour": 2.23,
+      "ec2UsdPerHour": 0.228
+    },
+    "m6i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.52,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.48
+    },
+    "m6i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.04,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.96
+    },
+    "m6i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 6.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.92
+    },
+    "m6i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 9.12,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.88
+    },
+    "m6i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 12.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.84
+    },
+    "m6i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 18.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.76
+    },
+    "m6i.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 512,
+      "dbuPerHour": 24.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.68
+    },
+    "m6i.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.38,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.12
+    },
+    "m6i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.76,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.24
+    },
+    "m6id.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.52,
+      "photonDbuPerHour": 4.408,
+      "ec2UsdPerHour": 0.5964
+    },
+    "m6id.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.04,
+      "photonDbuPerHour": 8.816,
+      "ec2UsdPerHour": 1.1928
+    },
+    "m6id.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 6.08,
+      "photonDbuPerHour": 17.632,
+      "ec2UsdPerHour": 2.3856
+    },
+    "m6id.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 9.12,
+      "photonDbuPerHour": 26.448,
+      "ec2UsdPerHour": 3.5784
+    },
+    "m6id.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 12.16,
+      "photonDbuPerHour": 35.264,
+      "ec2UsdPerHour": 4.7712
+    },
+    "m6id.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 18.24,
+      "photonDbuPerHour": 52.896,
+      "ec2UsdPerHour": 7.1568
+    },
+    "m6id.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 512,
+      "dbuPerHour": 24.32,
+      "photonDbuPerHour": 70.528,
+      "ec2UsdPerHour": 9.5424
+    },
+    "m6id.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.38,
+      "photonDbuPerHour": 1.102,
+      "ec2UsdPerHour": 0.1491
+    },
+    "m6id.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.76,
+      "photonDbuPerHour": 2.204,
+      "ec2UsdPerHour": 0.2982
+    },
+    "m6idn.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.52,
+      "photonDbuPerHour": 4.408,
+      "ec2UsdPerHour": 0.80496
+    },
+    "m6idn.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.04,
+      "photonDbuPerHour": 8.816,
+      "ec2UsdPerHour": 1.60992
+    },
+    "m6idn.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 6.08,
+      "photonDbuPerHour": 17.632,
+      "ec2UsdPerHour": 3.21984
+    },
+    "m6idn.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 9.12,
+      "photonDbuPerHour": 26.448,
+      "ec2UsdPerHour": 4.82976
+    },
+    "m6idn.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 12.16,
+      "photonDbuPerHour": 35.264,
+      "ec2UsdPerHour": 6.43968
+    },
+    "m6idn.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 18.24,
+      "photonDbuPerHour": 52.896,
+      "ec2UsdPerHour": 9.65952
+    },
+    "m6idn.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 512,
+      "dbuPerHour": 24.32,
+      "photonDbuPerHour": 70.528,
+      "ec2UsdPerHour": 12.87936
+    },
+    "m6idn.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.38,
+      "photonDbuPerHour": 1.102,
+      "ec2UsdPerHour": 0.20124
+    },
+    "m6idn.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.76,
+      "photonDbuPerHour": 2.204,
+      "ec2UsdPerHour": 0.40248
+    },
+    "m6in.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.52,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.702
+    },
+    "m6in.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.04,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.404
+    },
+    "m6in.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 6.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.808
+    },
+    "m6in.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 9.12,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.212
+    },
+    "m6in.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 12.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.616
+    },
+    "m6in.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 18.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 8.424
+    },
+    "m6in.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 512,
+      "dbuPerHour": 24.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 11.232
+    },
+    "m6in.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.38,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1755
+    },
+    "m6in.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.76,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.351
+    },
+    "m7a.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.8,
+      "photonDbuPerHour": 5.22,
+      "ec2UsdPerHour": 0.5796
+    },
+    "m7a.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.6,
+      "photonDbuPerHour": 10.44,
+      "ec2UsdPerHour": 1.1592
+    },
+    "m7a.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 7.2,
+      "photonDbuPerHour": 20.88,
+      "ec2UsdPerHour": 2.3184
+    },
+    "m7a.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 10.8,
+      "photonDbuPerHour": 31.32,
+      "ec2UsdPerHour": 3.4776
+    },
+    "m7a.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 14.4,
+      "photonDbuPerHour": 41.76,
+      "ec2UsdPerHour": 4.6368
+    },
+    "m7a.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 21.6,
+      "photonDbuPerHour": 62.64,
+      "ec2UsdPerHour": 6.9552
+    },
+    "m7a.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 512,
+      "dbuPerHour": 28.8,
+      "photonDbuPerHour": 83.52,
+      "ec2UsdPerHour": 9.2736
+    },
+    "m7a.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 43.2,
+      "photonDbuPerHour": 125.28,
+      "ec2UsdPerHour": 13.9104
+    },
+    "m7a.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.9,
+      "photonDbuPerHour": 2.61,
+      "ec2UsdPerHour": 0.2898
+    },
+    "m7g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.92,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.408
+    },
+    "m7g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.84,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.816
+    },
+    "m7g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 7.68,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.632
+    },
+    "m7g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 11.52,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.448
+    },
+    "m7g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 15.36,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.264
+    },
+    "m7g.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.102
+    },
+    "m7g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.96,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.204
+    },
+    "m7gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.92,
+      "photonDbuPerHour": 5.57,
+      "ec2UsdPerHour": 0.5368
+    },
+    "m7gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.84,
+      "photonDbuPerHour": 11.14,
+      "ec2UsdPerHour": 1.0735
+    },
+    "m7gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 7.68,
+      "photonDbuPerHour": 22.27,
+      "ec2UsdPerHour": 2.147
+    },
+    "m7gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 11.52,
+      "photonDbuPerHour": 33.41,
+      "ec2UsdPerHour": 3.2206
+    },
+    "m7gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 15.36,
+      "photonDbuPerHour": 44.54,
+      "ec2UsdPerHour": 4.2941
+    },
+    "m7gd.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.48,
+      "photonDbuPerHour": 1.39,
+      "ec2UsdPerHour": 0.1342
+    },
+    "m7gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.96,
+      "photonDbuPerHour": 2.78,
+      "ec2UsdPerHour": 0.2684
+    },
+    "m7i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.67,
+      "photonDbuPerHour": 4.84,
+      "ec2UsdPerHour": 0.504
+    },
+    "m7i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.34,
+      "photonDbuPerHour": 9.69,
+      "ec2UsdPerHour": 1.008
+    },
+    "m7i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 6.68,
+      "photonDbuPerHour": 19.37,
+      "ec2UsdPerHour": 2.016
+    },
+    "m7i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 10.02,
+      "photonDbuPerHour": 29.06,
+      "ec2UsdPerHour": 3.024
+    },
+    "m7i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 13.36,
+      "photonDbuPerHour": 38.74,
+      "ec2UsdPerHour": 4.032
+    },
+    "m7i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 20.04,
+      "photonDbuPerHour": 58.12,
+      "ec2UsdPerHour": 6.048
+    },
+    "m7i.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 40.08,
+      "photonDbuPerHour": 116.23,
+      "ec2UsdPerHour": 12.096
+    },
+    "m7i.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.42,
+      "photonDbuPerHour": 1.22,
+      "ec2UsdPerHour": 0.126
+    },
+    "m7i.metal-24xl": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 20.04,
+      "photonDbuPerHour": 58.12,
+      "ec2UsdPerHour": 6.048
+    },
+    "m7i.metal-48xl": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 40.08,
+      "photonDbuPerHour": 116.23,
+      "ec2UsdPerHour": 12.096
+    },
+    "m7i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.84,
+      "photonDbuPerHour": 2.44,
+      "ec2UsdPerHour": 0.252
+    },
+    "m8g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 2.01,
+      "photonDbuPerHour": 5.829,
+      "ec2UsdPerHour": 0.4488
+    },
+    "m8g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 4.02,
+      "photonDbuPerHour": 11.658,
+      "ec2UsdPerHour": 0.8976
+    },
+    "m8g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 8.04,
+      "photonDbuPerHour": 23.316,
+      "ec2UsdPerHour": 1.7952
+    },
+    "m8g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 12.06,
+      "photonDbuPerHour": 34.974,
+      "ec2UsdPerHour": 2.6928
+    },
+    "m8g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 16.09,
+      "photonDbuPerHour": 46.661,
+      "ec2UsdPerHour": 3.5904
+    },
+    "m8g.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 24.13,
+      "photonDbuPerHour": 69.977,
+      "ec2UsdPerHour": 5.3856
+    },
+    "m8g.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 48.26,
+      "photonDbuPerHour": 139.954,
+      "ec2UsdPerHour": 10.7712
+    },
+    "m8g.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.5,
+      "photonDbuPerHour": 1.45,
+      "ec2UsdPerHour": 0.1122
+    },
+    "m8g.medium": {
+      "vcpu": 1,
+      "memoryGb": 4,
+      "dbuPerHour": 0.26,
+      "photonDbuPerHour": 0.754,
+      "ec2UsdPerHour": 0.0561
+    },
+    "m8g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2244
+    },
+    "m8gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 2.01,
+      "photonDbuPerHour": 5.829,
+      "ec2UsdPerHour": 0.57968
+    },
+    "m8gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 4.02,
+      "photonDbuPerHour": 11.658,
+      "ec2UsdPerHour": 1.15936
+    },
+    "m8gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 8.04,
+      "photonDbuPerHour": 23.316,
+      "ec2UsdPerHour": 2.31872
+    },
+    "m8gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 12.06,
+      "photonDbuPerHour": 34.974,
+      "ec2UsdPerHour": 3.47808
+    },
+    "m8gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 16.09,
+      "photonDbuPerHour": 46.661,
+      "ec2UsdPerHour": 4.63744
+    },
+    "m8gd.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 24.13,
+      "photonDbuPerHour": 69.977,
+      "ec2UsdPerHour": 6.95616
+    },
+    "m8gd.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 48.26,
+      "photonDbuPerHour": 139.954,
+      "ec2UsdPerHour": 13.91232
+    },
+    "m8gd.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.5,
+      "photonDbuPerHour": 1.45,
+      "ec2UsdPerHour": 0.14492
+    },
+    "m8gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.28984
+    },
+    "m8i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.87,
+      "photonDbuPerHour": 5.42,
+      "ec2UsdPerHour": 0.5292
+    },
+    "m8i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.74,
+      "photonDbuPerHour": 10.85,
+      "ec2UsdPerHour": 1.0584
+    },
+    "m8i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 7.48,
+      "photonDbuPerHour": 21.69,
+      "ec2UsdPerHour": 2.1168
+    },
+    "m8i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 11.22,
+      "photonDbuPerHour": 32.54,
+      "ec2UsdPerHour": 3.1752
+    },
+    "m8i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 14.96,
+      "photonDbuPerHour": 43.38,
+      "ec2UsdPerHour": 4.2336
+    },
+    "m8i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 22.44,
+      "photonDbuPerHour": 65.08,
+      "ec2UsdPerHour": 6.3504
+    },
+    "m8i.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 44.88,
+      "photonDbuPerHour": 130.15,
+      "ec2UsdPerHour": 12.7008
+    },
+    "m8i.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.47,
+      "photonDbuPerHour": 1.36,
+      "ec2UsdPerHour": 0.1323
+    },
+    "m8i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.94,
+      "photonDbuPerHour": 2.71,
+      "ec2UsdPerHour": 0.2646
+    },
+    "m8id.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 1.87,
+      "photonDbuPerHour": 5.42,
+      "ec2UsdPerHour": 0.65604
+    },
+    "m8id.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 3.74,
+      "photonDbuPerHour": 10.85,
+      "ec2UsdPerHour": 1.31208
+    },
+    "m8id.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 7.48,
+      "photonDbuPerHour": 21.69,
+      "ec2UsdPerHour": 2.62416
+    },
+    "m8id.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 11.22,
+      "photonDbuPerHour": 32.54,
+      "ec2UsdPerHour": 3.93624
+    },
+    "m8id.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 14.96,
+      "photonDbuPerHour": 43.38,
+      "ec2UsdPerHour": 5.24832
+    },
+    "m8id.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 22.44,
+      "photonDbuPerHour": 65.08,
+      "ec2UsdPerHour": 7.87248
+    },
+    "m8id.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 44.88,
+      "photonDbuPerHour": 130.15,
+      "ec2UsdPerHour": 15.74496
+    },
+    "m8id.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.47,
+      "photonDbuPerHour": 1.36,
+      "ec2UsdPerHour": 0.16401
+    },
+    "m8id.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 0.94,
+      "photonDbuPerHour": 2.71,
+      "ec2UsdPerHour": 0.32802
+    },
+    "m9g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 2.41,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.4892
+    },
+    "m9g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 4.82,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.9784
+    },
+    "m9g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 9.64,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.9568
+    },
+    "m9g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 14.46,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.9352
+    },
+    "m9g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 19.28,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.9136
+    },
+    "m9g.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 28.92,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.8704
+    },
+    "m9g.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 57.84,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 11.7408
+    },
+    "m9g.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1223
+    },
+    "m9g.medium": {
+      "vcpu": 1,
+      "memoryGb": 4,
+      "dbuPerHour": 0.3,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.06115
+    },
+    "m9g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1.21,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2446
+    },
+    "m9gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 32,
+      "dbuPerHour": 2.41,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.63184
+    },
+    "m9gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 64,
+      "dbuPerHour": 4.82,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.26368
+    },
+    "m9gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 128,
+      "dbuPerHour": 9.64,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.52736
+    },
+    "m9gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 192,
+      "dbuPerHour": 14.46,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.79104
+    },
+    "m9gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 256,
+      "dbuPerHour": 19.28,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.05472
+    },
+    "m9gd.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 384,
+      "dbuPerHour": 28.92,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.58208
+    },
+    "m9gd.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 768,
+      "dbuPerHour": 57.84,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 15.16416
+    },
+    "m9gd.large": {
+      "vcpu": 2,
+      "memoryGb": 8,
+      "dbuPerHour": 0.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.15796
+    },
+    "m9gd.medium": {
+      "vcpu": 1,
+      "memoryGb": 4,
+      "dbuPerHour": 0.3,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.07898
+    },
+    "m9gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 16,
+      "dbuPerHour": 1.21,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.31592
+    },
+    "p2.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 488,
+      "dbuPerHour": 9.76,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 12.336
+    },
+    "p2.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 732,
+      "dbuPerHour": 19.52,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 24.672
+    },
+    "p2.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 61,
+      "dbuPerHour": 1.22,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.542
+    },
+    "p3.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 61,
+      "dbuPerHour": 4.15,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.234
+    },
+    "p3.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 244,
+      "dbuPerHour": 16.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 16.936
+    },
+    "p3.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 488,
+      "dbuPerHour": 33.2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 33.872
+    },
+    "p4d.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 1152,
+      "dbuPerHour": 44.45,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 28.54493
+    },
+    "p5.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 256,
+      "dbuPerHour": 7.41,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 8.944
+    },
+    "r4.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 61,
+      "dbuPerHour": 2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.6384
+    },
+    "r4.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 122,
+      "dbuPerHour": 4,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.2768
+    },
+    "r4.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 244,
+      "dbuPerHour": 8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.5536
+    },
+    "r4.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 488,
+      "dbuPerHour": 16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.1072
+    },
+    "r4.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 31,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.3192
+    },
+    "r5.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 1.8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.604
+    },
+    "r5.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 3.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.208
+    },
+    "r5.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 7.2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.416
+    },
+    "r5.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 10.8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.624
+    },
+    "r5.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 14.4,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.832
+    },
+    "r5.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 21.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 7.248
+    },
+    "r5.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.45,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.151
+    },
+    "r5.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 0.9,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.302
+    },
+    "r5a.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 1.61,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.544
+    },
+    "r5a.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 3.23,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.088
+    },
+    "r5a.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 6.46,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.176
+    },
+    "r5a.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 9.69,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.264
+    },
+    "r5a.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 12.91,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.352
+    },
+    "r5a.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 19.37,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 6.528
+    },
+    "r5a.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.41,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.136
+    },
+    "r5a.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 0.81,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.272
+    },
+    "r5d.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 1.8,
+      "photonDbuPerHour": 5.22,
+      "ec2UsdPerHour": 0.696
+    },
+    "r5d.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 3.6,
+      "photonDbuPerHour": 10.44,
+      "ec2UsdPerHour": 1.392
+    },
+    "r5d.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 7.2,
+      "photonDbuPerHour": 20.88,
+      "ec2UsdPerHour": 2.784
+    },
+    "r5d.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 10.8,
+      "photonDbuPerHour": 31.32,
+      "ec2UsdPerHour": 4.176
+    },
+    "r5d.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 14.4,
+      "photonDbuPerHour": 41.76,
+      "ec2UsdPerHour": 5.568
+    },
+    "r5d.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 21.6,
+      "photonDbuPerHour": 62.64,
+      "ec2UsdPerHour": 8.352
+    },
+    "r5d.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.45,
+      "photonDbuPerHour": 1.305,
+      "ec2UsdPerHour": 0.174
+    },
+    "r5d.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 0.9,
+      "photonDbuPerHour": 2.61,
+      "ec2UsdPerHour": 0.348
+    },
+    "r5dn.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.09,
+      "photonDbuPerHour": 6.061,
+      "ec2UsdPerHour": 0.816
+    },
+    "r5dn.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4.18,
+      "photonDbuPerHour": 12.122,
+      "ec2UsdPerHour": 1.632
+    },
+    "r5dn.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8.35,
+      "photonDbuPerHour": 24.215,
+      "ec2UsdPerHour": 3.264
+    },
+    "r5dn.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 12.53,
+      "photonDbuPerHour": 36.337,
+      "ec2UsdPerHour": 4.896
+    },
+    "r5dn.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 16.7,
+      "photonDbuPerHour": 48.43,
+      "ec2UsdPerHour": 6.528
+    },
+    "r5dn.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 25.06,
+      "photonDbuPerHour": 72.674,
+      "ec2UsdPerHour": 9.792
+    },
+    "r5dn.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.52,
+      "photonDbuPerHour": 1.508,
+      "ec2UsdPerHour": 0.204
+    },
+    "r5dn.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.04,
+      "photonDbuPerHour": 3.016,
+      "ec2UsdPerHour": 0.408
+    },
+    "r5n.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 1.8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.724
+    },
+    "r5n.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 3.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.448
+    },
+    "r5n.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 7.2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.896
+    },
+    "r5n.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 10.8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.344
+    },
+    "r5n.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 14.4,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.792
+    },
+    "r5n.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 21.6,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 8.688
+    },
+    "r5n.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.45,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.181
+    },
+    "r5n.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 0.9,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.362
+    },
+    "r6g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.4832
+    },
+    "r6g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.9664
+    },
+    "r6g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.9328
+    },
+    "r6g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 12,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.8992
+    },
+    "r6g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.8656
+    },
+    "r6g.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.5,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1208
+    },
+    "r6g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2416
+    },
+    "r6gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2,
+      "photonDbuPerHour": 5.8,
+      "ec2UsdPerHour": 0.556
+    },
+    "r6gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4,
+      "photonDbuPerHour": 11.6,
+      "ec2UsdPerHour": 1.112
+    },
+    "r6gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8,
+      "photonDbuPerHour": 23.2,
+      "ec2UsdPerHour": 2.224
+    },
+    "r6gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 12,
+      "photonDbuPerHour": 34.8,
+      "ec2UsdPerHour": 3.336
+    },
+    "r6gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 16,
+      "photonDbuPerHour": 46.4,
+      "ec2UsdPerHour": 4.448
+    },
+    "r6gd.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.5,
+      "photonDbuPerHour": 1.45,
+      "ec2UsdPerHour": 0.139
+    },
+    "r6gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1,
+      "photonDbuPerHour": 2.9,
+      "ec2UsdPerHour": 0.278
+    },
+    "r6i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.04,
+      "photonDbuPerHour": 5.92,
+      "ec2UsdPerHour": 0.604
+    },
+    "r6i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4.08,
+      "photonDbuPerHour": 11.83,
+      "ec2UsdPerHour": 1.208
+    },
+    "r6i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8.16,
+      "photonDbuPerHour": 23.66,
+      "ec2UsdPerHour": 2.416
+    },
+    "r6i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 12.24,
+      "photonDbuPerHour": 35.5,
+      "ec2UsdPerHour": 3.624
+    },
+    "r6i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 16.32,
+      "photonDbuPerHour": 47.33,
+      "ec2UsdPerHour": 4.832
+    },
+    "r6i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 24.48,
+      "photonDbuPerHour": 70.99,
+      "ec2UsdPerHour": 7.248
+    },
+    "r6i.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 1024,
+      "dbuPerHour": 32.64,
+      "photonDbuPerHour": 94.66,
+      "ec2UsdPerHour": 9.664
+    },
+    "r6i.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.51,
+      "photonDbuPerHour": 1.48,
+      "ec2UsdPerHour": 0.151
+    },
+    "r6i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.02,
+      "photonDbuPerHour": 2.96,
+      "ec2UsdPerHour": 0.302
+    },
+    "r6id.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.04,
+      "photonDbuPerHour": 5.916,
+      "ec2UsdPerHour": 0.696
+    },
+    "r6id.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4.08,
+      "photonDbuPerHour": 11.832,
+      "ec2UsdPerHour": 1.392
+    },
+    "r6id.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8.16,
+      "photonDbuPerHour": 23.664,
+      "ec2UsdPerHour": 2.784
+    },
+    "r6id.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 12.24,
+      "photonDbuPerHour": 35.496,
+      "ec2UsdPerHour": 4.176
+    },
+    "r6id.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 16.32,
+      "photonDbuPerHour": 47.328,
+      "ec2UsdPerHour": 5.568
+    },
+    "r6id.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 24.48,
+      "photonDbuPerHour": 70.992,
+      "ec2UsdPerHour": 8.352
+    },
+    "r6id.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 1024,
+      "dbuPerHour": 32.64,
+      "photonDbuPerHour": 94.656,
+      "ec2UsdPerHour": 11.136
+    },
+    "r6id.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.51,
+      "photonDbuPerHour": 1.479,
+      "ec2UsdPerHour": 0.174
+    },
+    "r6id.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.02,
+      "photonDbuPerHour": 2.958,
+      "ec2UsdPerHour": 0.348
+    },
+    "r6idn.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.04,
+      "photonDbuPerHour": 5.916,
+      "ec2UsdPerHour": 0.95472
+    },
+    "r6idn.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4.08,
+      "photonDbuPerHour": 11.832,
+      "ec2UsdPerHour": 1.90944
+    },
+    "r6idn.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8.16,
+      "photonDbuPerHour": 23.664,
+      "ec2UsdPerHour": 3.81888
+    },
+    "r6idn.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 12.24,
+      "photonDbuPerHour": 35.496,
+      "ec2UsdPerHour": 5.72832
+    },
+    "r6idn.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 16.32,
+      "photonDbuPerHour": 47.328,
+      "ec2UsdPerHour": 7.63776
+    },
+    "r6idn.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 24.48,
+      "photonDbuPerHour": 70.992,
+      "ec2UsdPerHour": 11.45664
+    },
+    "r6idn.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 1024,
+      "dbuPerHour": 32.64,
+      "photonDbuPerHour": 94.656,
+      "ec2UsdPerHour": 15.27552
+    },
+    "r6idn.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.51,
+      "photonDbuPerHour": 1.479,
+      "ec2UsdPerHour": 0.23868
+    },
+    "r6idn.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.02,
+      "photonDbuPerHour": 2.958,
+      "ec2UsdPerHour": 0.47736
+    },
+    "r6in.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.04,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.84708
+    },
+    "r6in.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.69416
+    },
+    "r6in.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.38832
+    },
+    "r6in.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 12.24,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.08248
+    },
+    "r6in.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 16.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 6.77664
+    },
+    "r6in.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 24.48,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 10.16496
+    },
+    "r6in.32xlarge": {
+      "vcpu": 128,
+      "memoryGb": 1024,
+      "dbuPerHour": 32.64,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 13.55328
+    },
+    "r6in.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.51,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.21177
+    },
+    "r6in.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.02,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.42354
+    },
+    "r7g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.52,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.5134
+    },
+    "r7g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 5.04,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.0269
+    },
+    "r7g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 10.08,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.0538
+    },
+    "r7g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 15.12,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 3.0806
+    },
+    "r7g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 20.16,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 4.1075
+    },
+    "r7g.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.63,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.1284
+    },
+    "r7g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.26,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2567
+    },
+    "r7gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.52,
+      "photonDbuPerHour": 7.31,
+      "ec2UsdPerHour": 0.6264
+    },
+    "r7gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 5.04,
+      "photonDbuPerHour": 14.62,
+      "ec2UsdPerHour": 1.2528
+    },
+    "r7gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 10.08,
+      "photonDbuPerHour": 29.23,
+      "ec2UsdPerHour": 2.5056
+    },
+    "r7gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 15.12,
+      "photonDbuPerHour": 43.85,
+      "ec2UsdPerHour": 3.7584
+    },
+    "r7gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 20.16,
+      "photonDbuPerHour": 58.46,
+      "ec2UsdPerHour": 5.0112
+    },
+    "r7gd.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.63,
+      "photonDbuPerHour": 1.83,
+      "ec2UsdPerHour": 0.1566
+    },
+    "r7gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.26,
+      "photonDbuPerHour": 3.65,
+      "ec2UsdPerHour": 0.3132
+    },
+    "r7i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.24,
+      "photonDbuPerHour": 6.5,
+      "ec2UsdPerHour": 0.6342
+    },
+    "r7i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 4.48,
+      "photonDbuPerHour": 12.99,
+      "ec2UsdPerHour": 1.2684
+    },
+    "r7i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 8.96,
+      "photonDbuPerHour": 25.98,
+      "ec2UsdPerHour": 2.5368
+    },
+    "r7i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 13.44,
+      "photonDbuPerHour": 38.98,
+      "ec2UsdPerHour": 3.8052
+    },
+    "r7i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 17.92,
+      "photonDbuPerHour": 51.97,
+      "ec2UsdPerHour": 5.0736
+    },
+    "r7i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 26.88,
+      "photonDbuPerHour": 77.95,
+      "ec2UsdPerHour": 7.6104
+    },
+    "r7i.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 53.76,
+      "photonDbuPerHour": 155.9,
+      "ec2UsdPerHour": 15.2208
+    },
+    "r7i.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.56,
+      "photonDbuPerHour": 1.62,
+      "ec2UsdPerHour": 0.15855
+    },
+    "r7i.metal-24xl": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 26.88,
+      "photonDbuPerHour": 77.95,
+      "ec2UsdPerHour": 7.6104
+    },
+    "r7i.metal-48xl": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 53.76,
+      "photonDbuPerHour": 155.9,
+      "ec2UsdPerHour": 15.2208
+    },
+    "r7i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.12,
+      "photonDbuPerHour": 3.25,
+      "ec2UsdPerHour": 0.3171
+    },
+    "r8g.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.64,
+      "photonDbuPerHour": 7.656,
+      "ec2UsdPerHour": 0.5648
+    },
+    "r8g.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 5.28,
+      "photonDbuPerHour": 15.312,
+      "ec2UsdPerHour": 1.1296
+    },
+    "r8g.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 10.56,
+      "photonDbuPerHour": 30.624,
+      "ec2UsdPerHour": 2.2592
+    },
+    "r8g.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 15.84,
+      "photonDbuPerHour": 45.936,
+      "ec2UsdPerHour": 3.3888
+    },
+    "r8g.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 21.12,
+      "photonDbuPerHour": 61.248,
+      "ec2UsdPerHour": 4.5184
+    },
+    "r8g.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 31.68,
+      "photonDbuPerHour": 91.872,
+      "ec2UsdPerHour": 6.7776
+    },
+    "r8g.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 63.36,
+      "photonDbuPerHour": 183.744,
+      "ec2UsdPerHour": 13.5552
+    },
+    "r8g.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.66,
+      "photonDbuPerHour": 1.914,
+      "ec2UsdPerHour": 0.1412
+    },
+    "r8g.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.2824
+    },
+    "r8gd.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.64,
+      "photonDbuPerHour": 7.656,
+      "ec2UsdPerHour": 0.67648
+    },
+    "r8gd.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 5.28,
+      "photonDbuPerHour": 15.312,
+      "ec2UsdPerHour": 1.35296
+    },
+    "r8gd.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 10.56,
+      "photonDbuPerHour": 30.624,
+      "ec2UsdPerHour": 2.70592
+    },
+    "r8gd.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 15.84,
+      "photonDbuPerHour": 45.936,
+      "ec2UsdPerHour": 4.05888
+    },
+    "r8gd.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 21.12,
+      "photonDbuPerHour": 61.248,
+      "ec2UsdPerHour": 5.41184
+    },
+    "r8gd.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 31.68,
+      "photonDbuPerHour": 91.872,
+      "ec2UsdPerHour": 8.11776
+    },
+    "r8gd.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 63.36,
+      "photonDbuPerHour": 183.744,
+      "ec2UsdPerHour": 16.23552
+    },
+    "r8gd.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.66,
+      "photonDbuPerHour": 1.914,
+      "ec2UsdPerHour": 0.16912
+    },
+    "r8gd.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.32,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.33824
+    },
+    "r8i.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.5,
+      "photonDbuPerHour": 7.25,
+      "ec2UsdPerHour": 0.66592
+    },
+    "r8i.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 5,
+      "photonDbuPerHour": 14.5,
+      "ec2UsdPerHour": 1.33184
+    },
+    "r8i.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 10,
+      "photonDbuPerHour": 29,
+      "ec2UsdPerHour": 2.66368
+    },
+    "r8i.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 15,
+      "photonDbuPerHour": 43.5,
+      "ec2UsdPerHour": 3.99552
+    },
+    "r8i.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 20,
+      "photonDbuPerHour": 58,
+      "ec2UsdPerHour": 5.32736
+    },
+    "r8i.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 30,
+      "photonDbuPerHour": 87,
+      "ec2UsdPerHour": 7.99104
+    },
+    "r8i.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 60,
+      "photonDbuPerHour": 174,
+      "ec2UsdPerHour": 15.98208
+    },
+    "r8i.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.63,
+      "photonDbuPerHour": 1.83,
+      "ec2UsdPerHour": 0.16648
+    },
+    "r8i.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.25,
+      "photonDbuPerHour": 3.63,
+      "ec2UsdPerHour": 0.33296
+    },
+    "r8id.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.5,
+      "photonDbuPerHour": 7.25,
+      "ec2UsdPerHour": 0.7656
+    },
+    "r8id.4xlarge": {
+      "vcpu": 16,
+      "memoryGb": 128,
+      "dbuPerHour": 5,
+      "photonDbuPerHour": 14.5,
+      "ec2UsdPerHour": 1.5312
+    },
+    "r8id.8xlarge": {
+      "vcpu": 32,
+      "memoryGb": 256,
+      "dbuPerHour": 10,
+      "photonDbuPerHour": 29,
+      "ec2UsdPerHour": 3.0624
+    },
+    "r8id.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 15,
+      "photonDbuPerHour": 43.5,
+      "ec2UsdPerHour": 4.5936
+    },
+    "r8id.16xlarge": {
+      "vcpu": 64,
+      "memoryGb": 512,
+      "dbuPerHour": 20,
+      "photonDbuPerHour": 58,
+      "ec2UsdPerHour": 6.1248
+    },
+    "r8id.24xlarge": {
+      "vcpu": 96,
+      "memoryGb": 768,
+      "dbuPerHour": 30,
+      "photonDbuPerHour": 87,
+      "ec2UsdPerHour": 9.1872
+    },
+    "r8id.48xlarge": {
+      "vcpu": 192,
+      "memoryGb": 1536,
+      "dbuPerHour": 60,
+      "photonDbuPerHour": 174,
+      "ec2UsdPerHour": 18.3744
+    },
+    "r8id.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.63,
+      "photonDbuPerHour": 1.83,
+      "ec2UsdPerHour": 0.1914
+    },
+    "r8id.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.25,
+      "photonDbuPerHour": 3.62,
+      "ec2UsdPerHour": 0.3828
+    },
+    "z1d.2xlarge": {
+      "vcpu": 8,
+      "memoryGb": 64,
+      "dbuPerHour": 2.66,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.904
+    },
+    "z1d.3xlarge": {
+      "vcpu": 12,
+      "memoryGb": 96,
+      "dbuPerHour": 3.99,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 1.356
+    },
+    "z1d.6xlarge": {
+      "vcpu": 24,
+      "memoryGb": 192,
+      "dbuPerHour": 7.97,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 2.712
+    },
+    "z1d.12xlarge": {
+      "vcpu": 48,
+      "memoryGb": 384,
+      "dbuPerHour": 15.94,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 5.424
+    },
+    "z1d.large": {
+      "vcpu": 2,
+      "memoryGb": 16,
+      "dbuPerHour": 0.66,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.226
+    },
+    "z1d.xlarge": {
+      "vcpu": 4,
+      "memoryGb": 32,
+      "dbuPerHour": 1.33,
+      "photonDbuPerHour": null,
+      "ec2UsdPerHour": 0.452
+    }
+  },
+  "exchangeRate": {
+    "audPerUsd": 1.5242,
+    "source": "RBA",
+    "rateDate": "2026-12-08"
+  },
+  "sources": [
+    "https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json",
+    "https://www.databricks.com/en-pricing-assets/data/pricing/cards.json",
+    "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/Asia%20Pacific%20(Sydney)/Linux/index.json",
+    "https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv"
+  ]
+}
