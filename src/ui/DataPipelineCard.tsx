@@ -6,7 +6,7 @@ import type { RulesOfThumb } from '../domain/rulesOfThumb.ts';
 import { TEMPLATES } from '../domain/templates.ts';
 import type { Action } from '../state.ts';
 import { Choice } from './Choice.tsx';
-import { COMPLEXITY_COPY, DATA_VOLUME_COPY, FREQUENCY_COPY, SOURCE_KIND_COPY } from './copy.ts';
+import { COMPLEXITY_COPY, DATA_VOLUME_COPY, describeDataPipeline, FREQUENCY_COPY, SOURCE_KIND_COPY } from './copy.ts';
 import { MoreDetails } from './MoreDetails.tsx';
 import { RunOptionComparison } from './RunOptionComparison.tsx';
 
@@ -16,9 +16,10 @@ type Props = {
   snapshot: PriceSnapshot;
   rules: RulesOfThumb;
   dispatch: Dispatch<Action>;
+  onDuplicate: () => void;
 };
 
-export function DataPipelineCard({ cost, aud, snapshot, rules, dispatch }: Props) {
+export function DataPipelineCard({ cost, aud, snapshot, rules, dispatch, onDuplicate }: Props) {
   const p = cost.dataPipeline;
   const template = TEMPLATES[p.templateId];
   const { chosen } = cost;
@@ -38,6 +39,7 @@ export function DataPipelineCard({ cost, aud, snapshot, rules, dispatch }: Props
             aria-label="Data Pipeline name"
             onChange={(e) => update({ name: e.target.value })}
           />
+          <span className="muted small">{describeDataPipeline(p)}</span>
         </div>
         <div className="pipeline-cost">
           <span className="pipeline-total">
@@ -48,6 +50,9 @@ export function DataPipelineCard({ cost, aud, snapshot, rules, dispatch }: Props
             likely {aud(chosen.lowUsd)} to {aud(chosen.highUsd)}
           </span>
         </div>
+        <button type="button" className="text-button" onClick={onDuplicate}>
+          Duplicate
+        </button>
         <button
           type="button"
           className="icon-button"

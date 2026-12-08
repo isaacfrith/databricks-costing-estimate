@@ -34,6 +34,13 @@ export function EstimateSummary({ name, cost, aud, usd, onRename }: Props) {
           <p className="summary-range">
             Likely between <strong>{aud(cost.lowUsd)}</strong> and <strong>{aud(cost.highUsd)}</strong>
           </p>
+          <p className="muted">About {aud(cost.totalUsd * 12)} a year</p>
+          {cost.totalUsd - cost.cheapestTotalUsd >= cost.totalUsd * 0.05 && (
+            <p className="saving-note">
+              Could be as low as <strong>{aud(cost.cheapestTotalUsd)}</strong> a month if each Data Pipeline ran the
+              cheapest way.
+            </p>
+          )}
           <dl className="split">
             <div>
               <dt>Databricks bill</dt>

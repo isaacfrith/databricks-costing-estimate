@@ -3,7 +3,9 @@ import { inputs, rules, settings, snapshot } from './config.ts';
 import { emptyEstimate, type TemplateId } from './domain/estimate.ts';
 import { exchangeRate, formatAud, formatDate, formatUsd } from './domain/money.ts';
 import { priceEstimate } from './domain/pricing.ts';
+import { exampleEstimate } from './exampleEstimate.ts';
 import { newId, readEstimateFromUrl, reducer, writeEstimateToUrl } from './state.ts';
+import { CompareTable } from './ui/CompareTable.tsx';
 import { DataPipelineCard } from './ui/DataPipelineCard.tsx';
 import { EstimateSummary } from './ui/EstimateSummary.tsx';
 import { Footer } from './ui/Footer.tsx';
@@ -35,10 +37,19 @@ export function App() {
     writeEstimateToUrl(estimate, { asOf: snapshot.asOf, totalAud: Math.round(totalAud * 100) / 100 });
   }, [estimate, totalAud]);
 
+  const scrollToSoon = (id: string) =>
+    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+
   const addDataPipeline = (templateId: TemplateId) => {
     const id = newId();
     dispatch({ type: 'add-data-pipeline', templateId, id });
-    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+    scrollToSoon(id);
+  };
+
+  const duplicateDataPipeline = (id: string) => {
+    const copyId = newId();
+    dispatch({ type: 'duplicate-data-pipeline', id, newId: copyId });
+    scrollToSoon(copyId);
   };
 
   return (
@@ -74,6 +85,13 @@ export function App() {
           />
         </aside>
         <div className="main-column">
+          {cost.dataPipelines.length > 1 && (
+            <CompareTable
+              cost={cost}
+              aud={aud}
+              onUse={(id, lockedRunOption) => dispatch({ type: 'update-details', id, patch: { lockedRunOption } })}
+            />
+          )}
           {cost.dataPipelines.map((dataPipelineCost) => (
             <DataPipelineCard
               key={dataPipelineCost.dataPipeline.id}
@@ -82,9 +100,14 @@ export function App() {
               snapshot={snapshot}
               rules={rules}
               dispatch={dispatch}
+              onDuplicate={() => duplicateDataPipeline(dataPipelineCost.dataPipeline.id)}
             />
           ))}
-          <TemplatePicker first={estimate.dataPipelines.length === 0} onPick={addDataPipeline} />
+          <TemplatePicker
+            first={estimate.dataPipelines.length === 0}
+            onPick={addDataPipeline}
+            onExample={() => dispatch({ type: 'load-estimate', estimate: exampleEstimate(newId) })}
+          />
         </div>
       </main>
 

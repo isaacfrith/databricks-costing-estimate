@@ -1,6 +1,15 @@
 // Plain-language wording for the questions a Project Owner answers.
 
-import type { Complexity, DataVolume, Frequency, PipelineEdition, SourceKind } from '../domain/estimate.ts';
+import type {
+  Complexity,
+  DataPipeline,
+  DataVolume,
+  Frequency,
+  PipelineEdition,
+  RunOptionId,
+  SourceKind,
+  TemplateId,
+} from '../domain/estimate.ts';
 
 export type ChoiceCopy = { label: string; hint: string };
 
@@ -34,3 +43,32 @@ export const EDITION_COPY: Record<PipelineEdition, string> = {
   pro: 'Pro (adds change data capture)',
   advanced: 'Advanced (adds data quality checks)',
 };
+
+export const RUN_OPTION_DESCRIPTIONS: Record<RunOptionId, string> = {
+  'serverless-job': 'Databricks provides the servers and you pay only while it runs.',
+  'classic-job': 'Runs on servers in your AWS account. Cheaper per hour, but AWS bills too and each run waits for start-up.',
+  'serverless-pipeline': 'Databricks’ managed pipeline product on Databricks’ servers, with retries and data checks built in.',
+  'classic-pipeline': 'The same managed pipeline product, on servers in your AWS account.',
+  dbt: 'Your team’s dbt project, sending its SQL to a Databricks SQL warehouse.',
+  'managed-ingestion': 'Databricks’ ready-made connectors copy the data for you.',
+};
+
+const WHAT_IT_DOES: Record<TemplateId, (p: DataPipeline) => string> = {
+  'copy-system': (p) => (p.sourceKind === 'app' ? 'Copies a cloud app' : 'Copies a database'),
+  'load-files': () => 'Loads arriving files',
+  transform: () => 'Builds reporting tables',
+  realtime: () => 'Streams data continuously',
+  custom: () => 'Custom data work',
+};
+
+/** One plain-English line describing a Data Pipeline, e.g. "Copies a database · medium data · once a day · simple copy". */
+export function describeDataPipeline(p: DataPipeline): string {
+  const continuous = p.frequency === 'continuous';
+  const parts = [
+    WHAT_IT_DOES[p.templateId](p),
+    `${DATA_VOLUME_COPY[p.dataVolume].label.toLowerCase()} data${continuous ? ' a day' : ''}`,
+    FREQUENCY_COPY[p.frequency].label.toLowerCase(),
+  ];
+  if (!continuous) parts.push(COMPLEXITY_COPY[p.complexity].label.toLowerCase());
+  return parts.join(' · ');
+}

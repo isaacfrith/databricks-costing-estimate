@@ -1,6 +1,7 @@
 import type { RunOptionId } from '../domain/estimate.ts';
 import type { DataPipelineCost } from '../domain/pricing.ts';
 import { RUN_OPTION_LABELS } from '../domain/templates.ts';
+import { RUN_OPTION_DESCRIPTIONS } from './copy.ts';
 
 type Props = {
   cost: DataPipelineCost;
@@ -34,6 +35,7 @@ export function RunOptionComparison({ cost, aud, onUse }: Props) {
                 </span>
                 <span className="option-total">{aud(o.totalUsd)}</span>
               </div>
+              <p className="option-description">{RUN_OPTION_DESCRIPTIONS[o.runOption]}</p>
               <div
                 className="range-bar"
                 role="img"

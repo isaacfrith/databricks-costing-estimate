@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { pipeline, testInputs } from './fixtures.ts';
 import {
   applicableRunOptions,
+  cheapestOption,
   chosenRunOption,
   priceDataPipeline,
   priceEstimate,
@@ -175,6 +176,14 @@ describe('priceEstimate', () => {
     expect(cost.totalUsd).toBeCloseTo(18.02112 + 26.106, 3);
     expect(cost.awsUsd).toBeCloseTo(18.886, 3);
     expect(cost.lowUsd).toBeCloseTo((18.02112 + 26.106) * 0.6, 3);
+  });
+
+  it('works out what the Estimate would cost if each Data Pipeline ran the cheapest way', () => {
+    // Classic Job (26.106) is locked on the second, but a Serverless Job (18.02112) is cheaper for both.
+    const lockedClassic = { ...dailyTransform, id: 'b', details: { lockedRunOption: 'classic-job' as const } };
+    const cost = priceEstimate({ name: '', dataPipelines: [dailyTransform, lockedClassic] }, testInputs);
+    expect(cheapestOption(cost.dataPipelines[1]).runOption).toBe('serverless-job');
+    expect(cost.cheapestTotalUsd).toBeCloseTo(2 * 18.02112, 4);
   });
 
   it('costs nothing when empty', () => {

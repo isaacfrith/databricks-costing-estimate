@@ -35,6 +35,8 @@ export type EstimateCost = {
   totalUsd: number;
   lowUsd: number;
   highUsd: number;
+  /** Most Likely Cost if every Data Pipeline used its cheapest Run Option. */
+  cheapestTotalUsd: number;
 };
 
 const MINUTES_BETWEEN_RUNS: Record<Exclude<Frequency, 'continuous'>, number> = {
@@ -233,6 +235,11 @@ export function priceRunOption(p: DataPipeline, option: RunOptionId, inputs: Pri
   };
 }
 
+/** The least expensive Run Option for a Data Pipeline (the first listed wins a tie). */
+export function cheapestOption(cost: DataPipelineCost): RunOptionCost {
+  return cost.options.reduce((best, o) => (o.totalUsd < best.totalUsd ? o : best));
+}
+
 export function priceDataPipeline(p: DataPipeline, inputs: PricingInputs): DataPipelineCost {
   const options = applicableRunOptions(p, inputs.rules).map((o) => priceRunOption(p, o, inputs));
   const chosenId = chosenRunOption(p, inputs.rules);
@@ -249,5 +256,6 @@ export function priceEstimate(estimate: Estimate, inputs: PricingInputs): Estima
     totalUsd: sum((c) => c.totalUsd),
     lowUsd: sum((c) => c.lowUsd),
     highUsd: sum((c) => c.highUsd),
+    cheapestTotalUsd: dataPipelines.reduce((t, d) => t + cheapestOption(d).totalUsd, 0),
   };
 }
