@@ -65,6 +65,8 @@ jobs:
 
   deploy:
     needs: build
+    # A skipped refresh-prices job would otherwise skip this job too.
+    if: always() && needs.build.result == 'success'
     runs-on: ubuntu-latest
     permissions:
       pages: write
