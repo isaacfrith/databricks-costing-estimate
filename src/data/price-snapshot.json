@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-14",
   "basis": {
     "cloud": "AWS",
     "region": "ap-southeast-2",
@@ -3882,9 +3882,9 @@
     }
   },
   "exchangeRate": {
-    "audPerUsd": 1.5242,
+    "audPerUsd": 1.5349,
     "source": "RBA",
-    "rateDate": "2026-12-08"
+    "rateDate": "2026-12-14"
   },
   "sources": [
     "https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json",
